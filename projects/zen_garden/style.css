@@ -24,3 +24,16 @@ a {
   color: #1f7a8c;
 }
 
+h1, h2, h3 {
+  color: #14263f;
+}
+
+h2 {
+  border-bottom: 3px solid #f2b134;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+

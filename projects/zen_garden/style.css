@@ -5,3 +5,22 @@
 
   All of your CSS goes in this file.
 */
+
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background: #f5f7fa;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: #1f7a8c;
+}
+

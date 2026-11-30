@@ -36,4 +36,13 @@ ul {
   list-style: none;
   padding: 0;
 }
+header {
+  background: #14263f;
+  padding: 10px 20px;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
 

@@ -77,3 +77,11 @@ footer a {
   color: white;
 }
 
+
+</style>
+
+<table id="t">
+  <tr><th colspan="3">Photos</th></tr>
+  <tr><td colspan="3"><img src="https://a-developz.github.io/projects/zen_garden/images/hero.jpg" alt="School building"></td></tr>
+  <tr>
+

@@ -80,123 +80,57 @@ footer a {
 
 </style>
 
-<table id="t">
-  <tr><th colspan="3">Photos</th></tr>
-  <tr><td colspan="3"><img src="https://a-developz.github.io/projects/zen_garden/images/hero.jpg" alt="School building"></td></tr>
-  <tr>
- <td><a href="https://arlingtontech.apsva.us/2026/11/04/alumni-discuss-what-they-gained-from-arlington-tech/"><img src="https://a-developz.github.io/projects/zen_garden/images/news-alumni.jpg" alt="Alumni"></a></td>
+}
 
-    <td><a href="https://arlingtontech.apsva.us/2026/10/23/spirit-week-oct-26-oct-30/"><img src="https://a-developz.github.io/projects/zen_garden/images/news-spirit-week.jpg" alt="Spirit Week"></a></td>
+#utility-nav    { grid-area: menu; }
+#logo   { grid-area: main; }
+#main-nav { grid-area: foot; }
 
-    <td><a href="https://arlingtontech.apsva.us/2026/10/08/2026-27-information-nights/"><img src="https://a-developz.github.io/projects/zen_garden/images/news-info-nights.jpg" alt="Info Nights"></a></td>
-  </tr>
- <tr>
-    <td><a href="https://arlingtontech.apsva.us/2026/07/29/arlington-techs-extraordinary-teens/"><img src="https://a-developz.github.io/projects/zen_garden/images/news-extraordinary-teens.jpg" alt="Teens"></a></td>
+@media (max-width: 600px) {
+    header {
+        grid:
+            "menu" 1fr
+            "img" 1fr
+            "menu2" 1fr
+            / 1fr;
+        padding-top: 1vh;
+        padding-left: 0.5vw;
+        padding-right: 0.5vw;
+    }
+    header ul a{
+      background-color:rgba(0, 0, 0, 0.0);
+      text-align: center;
+    }
 
-    <td><a href="https://arlingtontech.apsva.us/2026/07/17/information-for-new-students/"><img src="https://a-developz.github.io/projects/zen_garden/images/news-new-students.jpg" alt="New Students"></a></td>
-
-    <td><a href="https://arlingtontech.apsva.us/2026/06/19/arlington-tech-leads-in-as-degrees/"><img src="https://a-developz.github.io/projects/zen_garden/images/news-as-degrees.jpg" alt="AS Degrees"></a></td>
-</tr>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Page</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: system-ui, sans-serif; max-width: 900px; margin: 0 auto; }
-    img { display: block; width: 100%; background: #ddd; }
-    p { color: #555; line-height: 1.6; margin-bottom: 0.5rem; }
-    /* Layout */
-    .c1 {
+    #site-footer {
+        display: flex;
+        flex-direction: column;
+        
+    }
+    #footer-nav {
+      flex-wrap: wrap;
+    }
+    #logo img{
+      width: 100vw;
+    }
+    #hero img {
+      width: 100vw;
+      height: 25vh;
+      padding: 0;
+    }
+    #hero {
+      padding: 0;
+    }
+    #quick-links-list {
+      margin: 0.5vw;
+      padding: 0.5vw;
+    }
+    #quick-links a img{
+      width: 20vw;
+      padding: 1vw;
+    }
+    .quick-link-list {
       display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      grid-template-rows: auto auto auto auto auto auto auto auto auto auto auto;
-      padding: 1rem;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1vw;
     }
-    .c2 {
-      padding: 1rem;
-    }
-    .c3 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c4 {
-      padding: 1rem;
-    }
-    .c5 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c6 {
-      padding: 1rem;
-    }
-    .c7 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c8 {
-      padding: 1rem;
-    }
-    .c9 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c10 {
-      padding: 1rem;
-    }
-    .c11 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c12 {
-      padding: 1rem;
-    }
-    .c13 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c14 {
-      padding: 1rem;
-    }
-    .c15 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c16 {
-      padding: 1rem;
-    }
-    .c17 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c18 {
-      padding: 1rem;
-    }
-    .c19 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c20 {
-      padding: 1rem;
-    }
-    .c21 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c22 {
-      padding: 1rem;
-    }
-    .c23 {
-      width: 65%;
-      aspect-ratio: 4 / 3;
-    }
-    .c24 {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr 1fr;
-      padding: 2rem;
-    }
-  </style>
-</head>

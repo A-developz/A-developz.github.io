@@ -1,197 +1,35 @@
-:root {
-  --bg: #dbe7f3;
-  --surface: #f0f0f0;
-  --surface-dark: #dfdede;
-  --text: #454444;
-  --link: #098aed;
-  --radius: 0.5rem;
-}
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+* { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
-  min-height: 100vh;
-  background-color: var(--bg);
-  color: var(--text);
-  font-family: "SF Text Pro", "Helvetica Neue", Helvetica, Roboto, Arial, sans-serif;
-}
-
-a {
-  color: var(--link);
-  text-decoration: none;
-  padding: 0.5rem;
-}
-a:hover {
-  text-decoration: underline;
-}
-
-ul {
-  display: flex;
-  justify-content: space-around;
-  margin: 1rem 0;
-}
-
-main {
+  background: #dbe7f3;
+  color: #454444;
+  font-family: Helvetica, Arial, sans-serif;
   text-align: center;
 }
-main h2 {
-  font-size: 2rem;
-}
 
-/* Fixed bars */
-#skip-link {
-  position: fixed;
-#main-nav {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
+a { color: #098aed; text-decoration: none; padding: 0.5rem; }
+a:hover { text-decoration: underline; }
 
-.submenu {
-  display: none;
-}
-.menu-item:hover .submenu,
-.menu-item:focus-within .submenu {
-  display: block;
-}
+ul { display: flex; flex-wrap: wrap; justify-content: space-around; margin: 1rem 0; list-style: none; }
+.submenu { display: none; }
+.menu-item:hover .submenu { display: block; }
 
-/* Sections */
-#hero,
-#news {
-  padding: 2rem;
-  text-align: center;
-}
-#news {
-  background-color: var(--surface);
-}
-#events {
-  padding-top: 2rem;
-}
+header, #news, #quicklinks { background: #f0f0f0; }
+section { padding: 2rem; }
+h2 { font-size: 2rem; }
+#disclaimer { color: red; }
 
-/* Cards */
-.card-list {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  padding: 1rem;
-}
-.card {
-  margin: 1rem;
-  padding: 1rem;
-  background-color: var(--surface);
-  border-radius: var(--radius);
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.43);
-}
-.card img {
-  width: 75%;
-  aspect-ratio: 8 / 3;
-  border-radius: var(--radius);
-}
+.card-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.card { padding: 1rem; background: #f0f0f0; border-radius: 0.5rem; box-shadow: 0 4px 6px #0006; }
+.card img { width: 100%; aspect-ratio: 8 / 3; }
 
-/* Quick links */
-#quicklinks {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 3rem;
-  margin: 1rem 0;
-  padding: 1rem;
-  text-align: center;
-  background-color: var(--surface);
-}
-#quicklinks a {
-  display: block;
-  background-color: var(--surface-dark);
-  border-radius: var(--radius);
-}
+.quick-link-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 1rem; }
+.quick-link-list a { display: block; }
+.quick-link-list img { width: 65%; aspect-ratio: 1; }
 
-.quick-link-list {
-  display: grid;
-  grid-template-columns: repeat(6, 1fr);
-  gap: 2rem;
-  margin: 1rem 0;
-  padding: 3rem;
-  list-style: none;
-  text-align: center;
-}
-.quick-link-list img {
-  width: 65%;
-  aspect-ratio: 1 / 1;
-  margin: 1rem;
-  padding: 0.5rem 0.5rem 1.5rem;
-  background-color: #f0f0f092;
-  border-radius: var(--radius);
-}
-  grid-template-columns: 1fr 2fr 1fr;
-  gap: 1rem;
-  padding: 1rem;
-  color: #fff;
-  background-color: #2a2a2a;
-  text-align: center;
-}
-footer > * {
-  padding: 1rem;
-}
-#social {
-  width: 20%;
-}
-#footer-nav {
-  display: flex;
-  flex-direction: column;
-}
-#footer-nav ul {
-  list-style: none;
-}
+footer { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 1rem; padding: 2rem; color: white; background: #2a2a2a; }
 
-/* Mobile */
 @media (max-width: 600px) {
-  header {
-    margin: 0;
-    padding: 2vh 0.5vw 0;
-    color: #fff;
-    background-color: #585656;
-  }
-  header #logo {
-    padding-top: 8.5vh;
-  }
-  header ul {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    list-style: none;
-  }
-  header ul a {
-    padding: 0.5vw;
-  }
-
-  .card-list img {
-    height: 20vh;
-    max-width: 70vw;
-  }
-
-  .quick-link-list {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1vw;
-    padding: 0.5vw;
-  }
-  .quick-link-list img {
-    width: 20vw;
-    padding: 1vw;
-  }
-
-  #events ul {
-    display: grid;
-    gap: 0.5vw;
-    list-style: none;
-  }
-
-  footer {
-    grid-template-columns: 1fr;
-  }
-  #footer-nav ul {
-    flex-direction: column;
-    gap: 1vh;
-  }
+  .card-list, footer { grid-template-columns: 1fr; }
 }
 

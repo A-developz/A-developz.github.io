@@ -1,136 +1,197 @@
-s*
-  ITD110 Zen Garden Project
-  Your name:
-  Your design concept (one sentence):
-
-  All of your CSS goes in this file.
-*/
-
-
-body {
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-  color: #222;
-  background: #f5f7fa;
-  margin: 0;
+:root {
+  --bg: #dbe7f3;
+  --surface: #f0f0f0;
+  --surface-dark: #dfdede;
+  --text: #454444;
+  --link: #098aed;
+  --radius: 0.5rem;
 }
 
-img {
-  max-width: 100%;
-  height: auto;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "SF Text Pro", "Helvetica Neue", Helvetica, Roboto, Arial, sans-serif;
 }
 
 a {
-  color: #1f7a8c;
+  color: var(--link);
+  text-decoration: none;
+  padding: 0.5rem;
 }
-
-h1, h2, h3 {
-  color: #14263f;
-}
-
-h2 {
-  border-bottom: 3px solid #f2b134;
+a:hover {
+  text-decoration: underline;
 }
 
 ul {
-  list-style: none;
-  padding: 0;
-}
-header {
-  background: #14263f;
-  padding: 10px 20px;
-}
-
-header a {
-  color: white;
-  text-decoration: none;
-}
-nav li {
-  display: inline-block;
-  margin-right: 20px;
-}
-
-nav li ul {
-  display: none;
+  display: flex;
+  justify-content: space-around;
+  margin: 1rem 0;
 }
 
 main {
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 20px;
+  text-align: center;
+}
+main h2 {
+  font-size: 2rem;
 }
 
-article {
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  padding: 15px;
-  margin-bottom: 20px;
-
-footer {
-  background: #14263f;
-  color: white;
-  padding: 20px;
+/* Fixed bars */
+#skip-link {
+  position: fixed;
+#main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-footer a {
-  color: white;
+.submenu {
+  display: none;
+}
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+  display: block;
 }
 
-
-</style>
-
+/* Sections */
+#hero,
+#news {
+  padding: 2rem;
+  text-align: center;
+}
+#news {
+  background-color: var(--surface);
+}
+#events {
+  padding-top: 2rem;
 }
 
-#utility-nav    { grid-area: menu; }
-#logo   { grid-area: main; }
-#main-nav { grid-area: foot; }
+/* Cards */
+.card-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  padding: 1rem;
+}
+.card {
+  margin: 1rem;
+  padding: 1rem;
+  background-color: var(--surface);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.43);
+}
+.card img {
+  width: 75%;
+  aspect-ratio: 8 / 3;
+  border-radius: var(--radius);
+}
 
+/* Quick links */
+#quicklinks {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  text-align: center;
+  background-color: var(--surface);
+}
+#quicklinks a {
+  display: block;
+  background-color: var(--surface-dark);
+  border-radius: var(--radius);
+}
+
+.quick-link-list {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2rem;
+  margin: 1rem 0;
+  padding: 3rem;
+  list-style: none;
+  text-align: center;
+}
+.quick-link-list img {
+  width: 65%;
+  aspect-ratio: 1 / 1;
+  margin: 1rem;
+  padding: 0.5rem 0.5rem 1.5rem;
+  background-color: #f0f0f092;
+  border-radius: var(--radius);
+}
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 1rem;
+  padding: 1rem;
+  color: #fff;
+  background-color: #2a2a2a;
+  text-align: center;
+}
+footer > * {
+  padding: 1rem;
+}
+#social {
+  width: 20%;
+}
+#footer-nav {
+  display: flex;
+  flex-direction: column;
+}
+#footer-nav ul {
+  list-style: none;
+}
+
+/* Mobile */
 @media (max-width: 600px) {
-    header {
-        grid:
-            "menu" 1fr
-            "img" 1fr
-            "menu2" 1fr
-            / 1fr;
-        padding-top: 1vh;
-        padding-left: 0.5vw;
-        padding-right: 0.5vw;
-    }
-    header ul a{
-      background-color:rgba(0, 0, 0, 0.0);
-      text-align: center;
-    }
+  header {
+    margin: 0;
+    padding: 2vh 0.5vw 0;
+    color: #fff;
+    background-color: #585656;
+  }
+  header #logo {
+    padding-top: 8.5vh;
+  }
+  header ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    list-style: none;
+  }
+  header ul a {
+    padding: 0.5vw;
+  }
 
-    #site-footer {
-        display: flex;
-        flex-direction: column;
-        
-    }
-    #footer-nav {
-      flex-wrap: wrap;
-    }
-    #logo img{
-      width: 100vw;
-    }
-    #hero img {
-      width: 100vw;
-      height: 25vh;
-      padding: 0;
-    }
-    #hero {
-      padding: 0;
-    }
-    #quick-links-list {
-      margin: 0.5vw;
-      padding: 0.5vw;
-    }
-    #quick-links a img{
-      width: 20vw;
-      padding: 1vw;
-    }
-    .quick-link-list {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1vw;
-    }
+  .card-list img {
+    height: 20vh;
+    max-width: 70vw;
+  }
+
+  .quick-link-list {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1vw;
+    padding: 0.5vw;
+  }
+  .quick-link-list img {
+    width: 20vw;
+    padding: 1vw;
+  }
+
+  #events ul {
+    display: grid;
+    gap: 0.5vw;
+    list-style: none;
+  }
+
+  footer {
+    grid-template-columns: 1fr;
+  }
+  #footer-nav ul {
+    flex-direction: column;
+    gap: 1vh;
+  }
+}
+

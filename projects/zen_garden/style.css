@@ -1,4 +1,8 @@
-* { margin: 0; padding: 0; box-sizing: border-box; }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
 body {
   background: #dbe7f3;
@@ -7,29 +11,100 @@ body {
   text-align: center;
 }
 
-a { color: #098aed; text-decoration: none; padding: 0.5rem; }
-a:hover { text-decoration: underline; }
-
-ul { display: flex; flex-wrap: wrap; justify-content: space-around; margin: 1rem 0; list-style: none; }
-.submenu { display: none; }
-.menu-item:hover .submenu { display: block; }
-
-header, #news, #quicklinks { background: #f0f0f0; }
-section { padding: 2rem; }
-h2 { font-size: 2rem; }
-#disclaimer { color: red; }
-
-.card-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-.card { padding: 1rem; background: #f0f0f0; border-radius: 0.5rem; box-shadow: 0 4px 6px #0006; }
-.card img { width: 100%; aspect-ratio: 8 / 3; }
-
-.quick-link-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); gap: 1rem; }
-.quick-link-list a { display: block; }
-.quick-link-list img { width: 65%; aspect-ratio: 1; }
-
-footer { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 1rem; padding: 2rem; color: white; background: #2a2a2a; }
-
-@media (max-width: 600px) {
-  .card-list, footer { grid-template-columns: 1fr; }
+/* 2. Typography & Links */
+h2 {
+  font-size: 2rem;
 }
 
+a {
+  color: #098aed;
+  text-decoration: none;
+  padding: 0.5rem;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+#disclaimer {
+  color: red;
+}
+
+/* 3. Layout Components (Headers, Sections, Navigation) */
+header, section, #news, #quicklinks {
+  background: #f0f0f0;
+}
+
+section {
+  padding: 2rem;
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin: 1rem 0;
+  list-style: none;
+}
+
+/* Hover Dropdown Menu */
+.submenu {
+  display: none;
+}
+
+.menu-item:hover .submenu {
+  display: block;
+}
+
+/* 4. Grid Lists (Cards & Quick Links) */
+.card-list, 
+.quick-link-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.card-list {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card {
+  padding: 1rem;
+  background: #f0f0f0;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px #0006;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 8 / 3;
+}
+
+.quick-link-list {
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+}
+
+.quick-link-list a {
+  display: block;
+}
+
+.quick-link-list img {
+  width: 65%;
+  aspect-ratio: 1;
+}
+
+/* 5. Footer & Responsiveness */
+footer {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: 1rem;
+  padding: 2rem;
+  color: white;
+  background: #2a2a2a;
+}
+
+@media (max-width: 600px) {
+  .card-list, 
+  footer {
+    grid-template-columns: 1fr;
+  }
+}
